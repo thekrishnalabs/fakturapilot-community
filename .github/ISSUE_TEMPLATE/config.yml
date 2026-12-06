@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private product support
+    url: https://fakturapilot.de/kontakt
+    about: Account, billing, privacy and confidential support requests.
+  - name: Security vulnerability reporting
+    url: https://github.com/thekrishnalabs/fakturapilot-community/blob/main/SECURITY.md
+    about: Read the private vulnerability reporting instructions.
+  - name: Community discussions
+    url: https://github.com/thekrishnalabs/fakturapilot-community/discussions
+    about: Ask general questions and discuss product workflows.
