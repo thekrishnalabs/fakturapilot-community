@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/logo-primary.webp" alt="FakturaPilot" width="280">
+
 <img src="assets/banner.svg" alt="FakturaPilot — e-invoicing, simplified" width="100%">
 
 # FakturaPilot
@@ -40,7 +42,7 @@ FakturaPilot is a focused SaaS workspace for creating, checking and managing ele
 
 The product is designed around a simple idea:
 
-> Make compliant-looking, structured invoicing understandable and practical for small businesses.
+> Make structured invoicing understandable and practical for small businesses.
 
 FakturaPilot is a Krishna Labs product. This repository is its public community and documentation hub.
 
@@ -64,6 +66,10 @@ FakturaPilot was created to close that gap with a focused workflow for people wh
 | Documents, exports and communication are scattered | Bring core invoice work into one workspace |
 | German e-invoicing terminology is intimidating | Explain workflows in accessible language |
 | Users need multilingual access | Provide German, English and French product experiences |
+
+## Explore the workspace
+
+[Product showcase](docs/showcase.md) · [User workflows](docs/workflows.md) · [Format guide](docs/formats.md) · [Developer MCP guide](docs/mcp.md)
 
 ## Product capabilities
 
