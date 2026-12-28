@@ -68,7 +68,7 @@ Die technischen Leitfäden erklären Dokumentformate, Datenflüsse und Vertrauen
 
 ### FakturaPilot API · In Planung
 
-![Konzeptioneller API-Ablauf](assets/api-vision.svg)
+![Konzeptioneller API-Ablauf](assets/api-vision.webp)
 
 Eine öffentliche API für die Integration in eigene Anwendungen ist vorgesehen. Mögliche Einsatzgebiete sind ERP-Anbindungen und interne Finanzprozesse. Endpunkte, Authentifizierung, Preise, Limits und Veröffentlichungstermin sind noch nicht bekanntgegeben.
 
