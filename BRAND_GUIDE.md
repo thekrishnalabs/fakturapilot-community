@@ -27,8 +27,8 @@ FakturaPilot is a focused e-invoicing workspace for freelancers and small busine
 | Asset | Purpose |
 | --- | --- |
 | [logo-primary.webp](assets/logo-primary.webp) | Primary full-color brand mark |
-| [core-workspace.png](assets/core-workspace.png) | Core Workspace product showcase |
-| [banner.svg](assets/banner.svg) | Repository header banner |
+| [hero-v2.webp](assets/hero-v2.webp) | Aubergine workspace design concept |
+| [workspace-map.svg](assets/workspace-map.svg) | Branded workspace diagram |
 | [social-preview.svg](assets/social-preview.svg) | Social and link-preview artwork |
 
 ## Logo rules
