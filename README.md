@@ -16,6 +16,12 @@
 
 </div>
 
+<p align="center">
+  <img src="assets/core-workspace.png" alt="FakturaPilot Core Workspace product concept" width="100%">
+</p>
+
+<p align="center"><sub>Core Workspace concept — example data for product communication and developer context.</sub></p>
+
 ---
 
 ## Language navigation
