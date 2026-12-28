@@ -1,166 +1,114 @@
 <div align="center">
 
-<img src="assets/logo-primary.webp" alt="FakturaPilot" width="250">
+<img src="assets/logo-primary.webp" alt="FakturaPilot" width="260">
 
 # FakturaPilot
 
-### Structured invoicing. A clearer workflow.
+### E-Invoicing Workspace für Deutschland
 
-A focused e-invoicing workspace for freelancers and small businesses in Germany.
+Rechnungen vorbereiten, strukturierte Formate verstehen und Dokumente im Arbeitsbereich verwalten.
 
-[**Explore FakturaPilot ↗**](https://fakturapilot.de/) · [Documentation](https://fakturapilot.de/docs) · [Invoice checker](https://fakturapilot.de/e-rechnung-pruefen)
+[**Produkt entdecken ↗**](https://fakturapilot.de/) · [Dokumentation](https://fakturapilot.de/docs) · [E-Rechnung prüfen](https://fakturapilot.de/e-rechnung-pruefen)
 
-[English](#overview) · [Deutsch](docs/de.md) · [Hindi / Hinglish](docs/hi.md)
+[Deutsch](#deutsch) · [English](#english) · [Hindi / Hinglish](docs/hi.md)
 
-<br>
+<img src="assets/hero-v2.webp" alt="FakturaPilot Workspace Design in Aubergine und Lilac" width="100%">
 
-<img src="assets/hero-v2.webp" alt="FakturaPilot workspace design concept in aubergine and lilac" width="100%">
-
-<sub>Workspace design concept · Illustrative data</sub>
+<sub>Designkonzept mit Beispieldaten · Die tatsächliche Oberfläche kann abweichen.</sub>
 
 </div>
 
 ---
 
-## Overview
+## Deutsch
 
-FakturaPilot brings invoice preparation, structured document exports and related workflows into a hosted workspace by Krishna Labs. It is designed for people who need to move from business details to usable electronic invoices with clear review steps.
+FakturaPilot ist ein gehosteter E-Rechnungs-Arbeitsbereich von Krishna Labs für Selbstständige und kleine Unternehmen. Dieses Repository ist der öffentliche Einstieg in Produktwissen, technische Konzepte und Community-Austausch.
 
-## Why FakturaPilot?
+### Warum FakturaPilot?
 
-A visual invoice and a structured electronic invoice serve different purposes. Small teams need a practical way to prepare both, understand validation feedback and retrieve their documents.
+Eine lesbare Rechnung und ein strukturiertes Rechnungsformat erfüllen unterschiedliche Aufgaben. FakturaPilot verbindet die Vorbereitung, Prüfung und Verwaltung in einem geführten Ablauf.
 
-| Challenge | Product approach |
+![Arbeitsbereich im Überblick](assets/workspace-map.svg)
+
+| Bereich | Zweck |
 | --- | --- |
-| PDF-only workflows lack structured data | Support XML and hybrid invoice formats |
-| Technical errors are difficult to interpret | Present field-level and format guidance |
-| Documents and delivery are scattered | Organize invoice, archive and inbox workflows |
-| Full accounting suites can be complex | Keep the experience focused on invoicing |
+| Rechnungsassistent | Kundendaten, Positionen, Termine und Vorschau vorbereiten |
+| XRechnung | Strukturierte XML-Rechnungen in unterstützten Abläufen erstellen |
+| ZUGFeRD / Factur-X | PDF und eingebettete Rechnungsdaten kombinieren |
+| Prüfung | Unterstützte Dateien und Hinweise untersuchen |
+| Smart Inbox | Nachrichten und unterstützte Anhänge bearbeiten |
+| Archiv | Finalisierte Dokumente wiederfinden |
+| DATEV und Bank | Unterstützte Exporte und Abstimmungen vorbereiten |
 
-## Who it is designed for
+Funktionen hängen vom Tarif und der Produktversion ab. Aktuelle Verfügbarkeit finden Sie auf der Produktwebsite.
 
-- **Freelancers** can prepare invoices and review structured output through a guided flow.
-- **Small businesses** can organize customer records and retrieve finalized documents where available.
-- **Finance teams** can review supported accounting exports and reconciliation workflows.
-- **Developers** can explore invoice formats and the boundaries of the proposed MCP interface.
+### Der Rechnungsablauf
 
-## Inside the workspace
+![Animierter Rechnungsablauf](assets/workflow.webp)
 
-![Workspace map: customers, invoices, Smart Inbox and archive](assets/workspace-map.svg)
+1. **Entwurf** — Geschäftsdaten und Positionen erfassen.
+2. **Prüfung** — Hinweise zu Feldern und Formaten prüfen.
+3. **Export** — das verfügbare Format auswählen.
+4. **Archiv** — finalisierte Dokumente bei verfügbarer Archivfunktion abrufen.
 
-The workspace connects customer context with invoice preparation and document retrieval. Smart Inbox provides a separate place to review incoming messages and supported attachments. Feature availability depends on the account and release.
+![Dokumentformate](assets/document-formats.svg)
 
-## Workspace capabilities
+XRechnung, ZUGFeRD und Factur-X haben versionsabhängige Anforderungen. PDF/A-Prüfung und XML-Geschäftsregeln sind getrennt zu berücksichtigen. Prüfen Sie die Vorgaben des Empfängers.
 
-| Area | Purpose |
+### Für Entwickler in Deutschland
+
+Die technischen Leitfäden erklären Dokumentformate, Datenflüsse und Vertrauensgrenzen. Nutzen Sie ausschließlich synthetische Beispiele in öffentlichen Diskussionen.
+
+| Einstieg | Inhalt |
 | --- | --- |
-| Invoice assistant | Prepare customer details, positions, dates and previews |
-| XRechnung | Generate structured XML in supported workflows |
-| ZUGFeRD / Factur-X | Combine readable PDF and embedded invoice data |
-| Invoice checker | Inspect supported invoice files and review findings |
-| Archive | Retrieve finalized documents where storage is available |
-| Smart Inbox | Review incoming messages and supported attachments |
-| DATEV and banking | Prepare supported accounting handoffs and reconciliation |
-| Customer workflows | Manage customer information and supported delivery options |
+| [Entwicklerleitfaden](docs/developer-guide.md) | Konzeptionelle Architektur und Zugriffsschutz |
+| [Formatleitfaden](docs/formats.md) | XML, Hybrid-PDF und Validierung |
+| [MCP](docs/mcp.md) | Stateless-Werkzeuge für bereitgestellte Daten |
+| [API-Ausblick](docs/api-roadmap.md) | Geplante Integration und offene Fragen |
 
-Availability varies by plan and release. Check the [product website](https://fakturapilot.de/) for current offerings.
+### FakturaPilot API · In Planung
 
-## From draft to document
+![Konzeptioneller API-Ablauf](assets/api-vision.svg)
 
-![Animated invoice workflow](assets/workflow.webp)
+Eine öffentliche API für die Integration in eigene Anwendungen ist vorgesehen. Mögliche Einsatzgebiete sind ERP-Anbindungen und interne Finanzprozesse. Endpunkte, Authentifizierung, Preise, Limits und Veröffentlichungstermin sind noch nicht bekanntgegeben.
 
-1. **Draft** — enter business and customer details, then add line items.
-2. **Validate** — review missing fields and format feedback.
-3. **Export** — choose an available document format.
-4. **Archive** — retrieve finalized files through the supported workspace.
+[API-Ausblick lesen](docs/api-roadmap.md) · [Interesse diskutieren](https://github.com/thekrishnalabs/fakturapilot-community/discussions)
 
-A readable PDF does not by itself establish e-invoice conformance. Check the applicable profile and recipient requirements independently.
+### Vertrauen und Community
 
-## Understanding document formats
+- [Fehler melden](https://github.com/thekrishnalabs/fakturapilot-community/issues/new?template=bug_report.yml) mit anonymisierten Beispielen.
+- [Verbesserung vorschlagen](https://github.com/thekrishnalabs/fakturapilot-community/issues/new?template=feature_request.yml).
+- [Sicherheitsprobleme vertraulich melden](SECURITY.md).
+- [Beiträge](CONTRIBUTING.md) · [Verhaltensregeln](CODE_OF_CONDUCT.md) · [Roadmap](ROADMAP.md)
 
-![Comparison of XRechnung, ZUGFeRD, Factur-X and PDF/A-3b](assets/document-formats.svg)
+---
 
-| Format | What to know |
-| --- | --- |
-| XRechnung | Structured XML for German electronic invoicing workflows. Applicable business rules matter alongside schema validity. |
-| ZUGFeRD / Factur-X | Hybrid invoices combine a readable PDF with embedded structured invoice data. |
-| PDF/A-3b | A PDF archival profile relevant to hybrid document packaging. PDF/A validation and XML validation are separate checks. |
-| DATEV | Accounting handoff requires the correct export mapping and verification in the receiving workflow. |
+## English
 
-Read the [format guide](docs/formats.md) for more context. Requirements and profile versions can change, so verify against the recipient's current specification.
+FakturaPilot brings invoice preparation, structured exports, document retrieval and supported accounting workflows into a focused hosted workspace.
 
-## Common journeys
+![Invoice workflow](assets/workflow.webp)
 
-### Prepare an invoice
+Explore the [product overview](docs/project-overview.md), [workflows](docs/workflows.md), [format guide](docs/formats.md) and [developer guide](docs/developer-guide.md).
 
-1. Set business details and select or create a customer.
-2. Enter line items, dates and applicable tax information.
-3. Review the preview and address validation feedback.
-4. Finalize using an available export format and retrieve the document.
+### Developer API
 
-### Review an incoming document
+A public API is planned for integrating e-invoicing into business applications. The [API preview](docs/api-roadmap.md) explains the conceptual journey. Endpoints, authentication, pricing and release timing remain unpublished. The [MCP design](docs/mcp.md) has a separate scope.
 
-1. Open the invoice checker or review a supported attachment in Smart Inbox.
-2. Inspect extracted fields and any reported issues.
-3. Confirm the relevant profile and recipient requirements before relying on the result.
+### Trust and availability
 
-### Hand off to accounting
+Feature access depends on plan and release. Validation guidance does not guarantee recipient acceptance or replace professional tax advice. Never post real invoices, bank details, personal identifiers or credentials publicly.
 
-Select the relevant finalized invoices and use an available DATEV export. Check the receiving system's import result and reconcile exceptions with your accounting team.
-
-See the [workflow guide](docs/workflows.md) for more details.
-
-## For developers
-
-The public documentation explains product concepts and technical boundaries.
-
-| Guide | Contents |
-| --- | --- |
-| [Developer guide](docs/developer-guide.md) | Conceptual architecture and trust boundaries |
-| [Format guide](docs/formats.md) | XML, hybrid PDF, PDF/A and accounting export concepts |
-| [MCP guide](docs/mcp.md) | Supplied-data tools and activation boundaries |
-| [Workflow guide](docs/workflows.md) | Invoice and document journeys |
-| [Product overview](docs/project-overview.md) | Audience, rationale and scope |
-| [Brand guide](BRAND_GUIDE.md) | Visual identity and usage |
-
-The MCP package describes stateless tools for drafting, calculation, preliminary validation and XML reading. Hosted availability requires separate verification.
-
-### Integration boundaries
-
-The public MCP design covers four supplied-data operations.
-
-| Tool | Purpose |
-| --- | --- |
-| `create_invoice_draft` | Prepare an ephemeral draft |
-| `calculate_invoice` | Calculate line and tax totals |
-| `validate_invoice` | Run preliminary invoice checks |
-| `read_einvoice` | Read supported XML header fields |
-
-These tools are designed around caller-provided data. Saved records, paid finalization and email delivery are outside the public tool scope. Hosted availability requires verification.
-
-### Privacy and trust
-
-Use synthetic examples when exploring the documentation. Account boundaries, document access and billing entitlements are important application concerns. Public issues should never contain real invoices, identifiers or credentials. See the [security policy](SECURITY.md).
-
-## Community
-
-- [Discuss the product](https://github.com/thekrishnalabs/fakturapilot-community/discussions)
-- [Report a bug](https://github.com/thekrishnalabs/fakturapilot-community/issues/new?template=bug_report.yml)
-- [Suggest an improvement](https://github.com/thekrishnalabs/fakturapilot-community/issues/new?template=feature_request.yml)
-- [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
-
-Use synthetic examples in public reports. Keep invoices, personal information, banking details and credentials private.
+---
 
 ## Repository scope
 
-This is the public showcase and community documentation hub. Application source and operational configuration remain private. This repository grants no software license. Product guidance does not replace legal or tax advice.
-
----
+This public repository contains product documentation, visual assets and community feedback. Application source and operational configuration remain private. See the [brand guide](BRAND_GUIDE.md) for asset usage.
 
 <div align="center">
 
 **FakturaPilot · A Krishna Labs product**
 
-[Website](https://fakturapilot.de/) · [Contact](https://fakturapilot.de/kontakt)
+[Website](https://fakturapilot.de/) · [Kontakt](https://fakturapilot.de/kontakt)
 
 </div>
