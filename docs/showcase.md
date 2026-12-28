@@ -1,43 +1,25 @@
-# FakturaPilot Product Showcase
+# FakturaPilot Showcase
 
-## Core Workspace
+![FakturaPilot workspace concept](../assets/hero-v2.webp)
 
-The Core Workspace is the central product concept for FakturaPilot: one focused place for invoices, documents, validation and related workflows.
+*Illustrative design concept using example data.*
 
-![FakturaPilot Core Workspace](../assets/core-workspace.png)
+## Workspace
 
-> Design concept using example data. The visual communicates product direction and workflow structure; it is not a promise that every screen or feature is available in every plan.
+![Workspace map](../assets/workspace-map.svg)
 
-## What the concept communicates
+Explore customer management, invoice preparation, Smart Inbox and document retrieval. Availability varies by plan and release.
 
-### Dashboard
+## Invoice journey
 
-A business overview for recent activity, invoice totals, open invoices and overdue items.
+![Animated invoice journey](../assets/workflow.webp)
 
-### Invoice assistant
+Draft your invoice, review checks, select a supported export and retrieve finalized documents.
 
-A guided, step-by-step invoice flow that separates customer selection, positions, details and preview.
+## Developer integration
 
-### Document preview
+![Planned API journey](../assets/api-vision.svg)
 
-A finalized invoice view that surfaces the document format, structured-data profile and available actions.
+The public API is in planning. See the [API outlook](api-roadmap.md) for details.
 
-### E-invoice validator
-
-A focused inspection workflow for supported PDF and XML files, with results separated into readable validation, invoice data and technical details.
-
-## Why this matters
-
-The visual direction is intentionally product-led:
-
-- business users can understand the workflow without learning accounting software first;
-- developers can see the major product domains and boundaries;
-- the interface keeps structured e-invoicing visible instead of hiding it behind a generic PDF export;
-- the system presents validation as guidance, not as an unsupported legal guarantee.
-
-## Related documentation
-
-- [Product overview](project-overview.md)
-- [Developer guide](developer-guide.md)
-- [Brand guide](../BRAND_GUIDE.md)
-- [Main README](../README.md)
+[Product overview](project-overview.md) · [Brand guide](../BRAND_GUIDE.md) · [Home](../README.md)
