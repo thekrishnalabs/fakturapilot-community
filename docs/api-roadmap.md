@@ -2,7 +2,7 @@
 
 [Deutsch](#deutsch) · [English](#english) · [README](../README.md)
 
-![Conceptual API journey](../assets/api-vision.svg)
+![Conceptual API journey](../assets/api-vision.webp)
 
 ## Deutsch
 
