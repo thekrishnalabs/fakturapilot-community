@@ -13,3 +13,9 @@ This document describes proposed product directions, not committed release dates
 Priorities may change based on user feedback, technical feasibility and applicable standards. Check the [product website](https://fakturapilot.de/) for current availability.
 
 [Suggest an improvement](https://github.com/thekrishnalabs/fakturapilot-community/issues/new?template=feature_request.yml)
+
+## Developer API · Planned
+
+![API concept](assets/api-vision.svg)
+
+A public integration API is planned for German developers and business applications. Endpoints, authentication, pricing, limits and timing remain to be announced. Follow the [German and English API outlook](docs/api-roadmap.md).
