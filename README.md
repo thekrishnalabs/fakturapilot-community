@@ -140,6 +140,8 @@ This is **not** the application source repository and **not** a self-hosted dist
 | --- | --- |
 | Understand the product | [Product overview](docs/project-overview.md) |
 | Understand the conceptual architecture | [Developer guide](docs/developer-guide.md) |
+| View the product showcase | [Core Workspace showcase](docs/showcase.md) |
+| Use the official visual language | [Brand guide](BRAND_GUIDE.md) |
 | Use the product | [FakturaPilot website](https://fakturapilot.de/) |
 | Read technical references | [Product documentation](https://fakturapilot.de/docs) |
 | Check an invoice | [Invoice checker](https://fakturapilot.de/e-rechnung-pruefen) |
