@@ -37,6 +37,19 @@ A visual invoice and a structured electronic invoice serve different purposes. S
 | Documents and delivery are scattered | Organize invoice, archive and inbox workflows |
 | Full accounting suites can be complex | Keep the experience focused on invoicing |
 
+## Who it is designed for
+
+- **Freelancers** can prepare invoices and review structured output through a guided flow.
+- **Small businesses** can organize customer records and retrieve finalized documents where available.
+- **Finance teams** can review supported accounting exports and reconciliation workflows.
+- **Developers** can explore invoice formats and the boundaries of the proposed MCP interface.
+
+## Inside the workspace
+
+![Workspace map: customers, invoices, Smart Inbox and archive](assets/workspace-map.svg)
+
+The workspace connects customer context with invoice preparation and document retrieval. Smart Inbox provides a separate place to review incoming messages and supported attachments. Feature availability depends on the account and release.
+
 ## Workspace capabilities
 
 | Area | Purpose |
@@ -63,6 +76,40 @@ Availability varies by plan and release. Check the [product website](https://fak
 
 A readable PDF does not by itself establish e-invoice conformance. Check the applicable profile and recipient requirements independently.
 
+## Understanding document formats
+
+![Comparison of XRechnung, ZUGFeRD, Factur-X and PDF/A-3b](assets/document-formats.svg)
+
+| Format | What to know |
+| --- | --- |
+| XRechnung | Structured XML for German electronic invoicing workflows. Applicable business rules matter alongside schema validity. |
+| ZUGFeRD / Factur-X | Hybrid invoices combine a readable PDF with embedded structured invoice data. |
+| PDF/A-3b | A PDF archival profile relevant to hybrid document packaging. PDF/A validation and XML validation are separate checks. |
+| DATEV | Accounting handoff requires the correct export mapping and verification in the receiving workflow. |
+
+Read the [format guide](docs/formats.md) for more context. Requirements and profile versions can change, so verify against the recipient's current specification.
+
+## Common journeys
+
+### Prepare an invoice
+
+1. Set business details and select or create a customer.
+2. Enter line items, dates and applicable tax information.
+3. Review the preview and address validation feedback.
+4. Finalize using an available export format and retrieve the document.
+
+### Review an incoming document
+
+1. Open the invoice checker or review a supported attachment in Smart Inbox.
+2. Inspect extracted fields and any reported issues.
+3. Confirm the relevant profile and recipient requirements before relying on the result.
+
+### Hand off to accounting
+
+Select the relevant finalized invoices and use an available DATEV export. Check the receiving system's import result and reconcile exceptions with your accounting team.
+
+See the [workflow guide](docs/workflows.md) for more details.
+
 ## For developers
 
 The public documentation explains product concepts and technical boundaries.
@@ -77,6 +124,23 @@ The public documentation explains product concepts and technical boundaries.
 | [Brand guide](BRAND_GUIDE.md) | Visual identity and usage |
 
 The MCP package describes stateless tools for drafting, calculation, preliminary validation and XML reading. Hosted availability requires separate verification.
+
+### Integration boundaries
+
+The public MCP design covers four supplied-data operations.
+
+| Tool | Purpose |
+| --- | --- |
+| `create_invoice_draft` | Prepare an ephemeral draft |
+| `calculate_invoice` | Calculate line and tax totals |
+| `validate_invoice` | Run preliminary invoice checks |
+| `read_einvoice` | Read supported XML header fields |
+
+These tools are designed around caller-provided data. Saved records, paid finalization and email delivery are outside the public tool scope. Hosted availability requires verification.
+
+### Privacy and trust
+
+Use synthetic examples when exploring the documentation. Account boundaries, document access and billing entitlements are important application concerns. Public issues should never contain real invoices, identifiers or credentials. See the [security policy](SECURITY.md).
 
 ## Community
 
