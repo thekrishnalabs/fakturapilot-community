@@ -48,6 +48,10 @@ Availability depends on the product version and plan. Consult the [official webs
 
 ## How the workflow fits together
 
+![Animated invoice workflow from draft through validation, export and archive](assets/workflow.webp)
+
+*Illustrated workflow. Available actions depend on your plan.*
+
 ```mermaid
 flowchart TD
   A[Business and customer details] --> B[Invoice assistant]
