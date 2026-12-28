@@ -55,6 +55,14 @@ Funktionen hängen vom Tarif und der Produktversion ab. Aktuelle Verfügbarkeit 
 
 XRechnung, ZUGFeRD und Factur-X haben versionsabhängige Anforderungen. PDF/A-Prüfung und XML-Geschäftsregeln sind getrennt zu berücksichtigen. Prüfen Sie die Vorgaben des Empfängers.
 
+### Entwicklerstart
+
+![Geplanter Integrationsablauf](assets/api-vision.webp)
+
+- [Erste Schritte für Entwickler](docs/developer-start.md)
+- [Integrations-Checkliste](docs/integration-checklist.md)
+- [Vertrauen und häufige Fragen](docs/trust-faq.md)
+
 ### Für Entwickler in Deutschland
 
 Die technischen Leitfäden erklären Dokumentformate, Datenflüsse und Vertrauensgrenzen. Nutzen Sie ausschließlich synthetische Beispiele in öffentlichen Diskussionen.
