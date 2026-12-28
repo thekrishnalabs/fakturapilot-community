@@ -1,13 +1,41 @@
 # Contributing to FakturaPilot Community
 
-Feedback, reproducible bug reports and documentation suggestions are welcome.
+Thank you for helping improve the public FakturaPilot product experience.
 
-- Search existing issues before opening a new report.
-- Describe the problem, expected behavior and actual behavior.
-- Provide synthetic examples only; remove identifying information.
-- Suggest improvements in terms of the user problem rather than a mandated implementation.
-- Keep discussion constructive and relevant.
+## What belongs here?
 
-This repository does not contain the application source. Pull requests should be limited to public community documentation unless maintainers explicitly request another contribution. No license or contributor agreement is implied.
+Good contributions include:
 
-Use private support for account or payment issues and follow [SECURITY.md](SECURITY.md) for vulnerabilities.
+- clearer product documentation;
+- translations and language improvements;
+- standards terminology corrections;
+- safer examples using synthetic data;
+- reproducible issue reports;
+- roadmap feedback;
+- improvements to community workflows.
+
+This repository does not contain the private application source. Do not submit credentials, production configuration, customer records or private infrastructure details.
+
+## Before opening an issue
+
+1. Search existing issues and discussions.
+2. Confirm the problem is reproducible or explain why it is not.
+3. Remove all personal, tax, banking and customer information.
+4. Use a synthetic invoice or redacted screenshot.
+5. Choose the correct issue template.
+
+## Pull request expectations
+
+- Keep the change focused.
+- Explain the user problem and intended outcome.
+- Use clear Markdown.
+- Check links and headings.
+- Avoid unsupported compliance claims.
+- Do not imply that preliminary validation is legal or tax certification.
+- Mention what you verified.
+
+## Communication standards
+
+Be specific, respectful and useful. Explain the business impact of a problem instead of prescribing a large implementation without context.
+
+For account, billing or privacy matters, use [private support](https://fakturapilot.de/kontakt). For suspected vulnerabilities, follow [SECURITY.md](SECURITY.md).
