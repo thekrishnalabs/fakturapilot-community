@@ -1,13 +1,42 @@
-# Community guide
+# FakturaPilot Community Guide
 
-Welcome to the FakturaPilot community. This space is for product feedback and public documentation.
+This repository is the public product and documentation hub for FakturaPilot.
 
-| You want to… | Where to go |
+## Choose the right channel
+
+| You want to… | Use |
 | --- | --- |
-| Report a reproducible problem | [Bug report](https://github.com/thekrishnalabs/fakturapilot-community/issues/new?template=bug_report.yml) |
+| Report a reproducible product problem | [Bug report](https://github.com/thekrishnalabs/fakturapilot-community/issues/new?template=bug_report.yml) |
 | Propose an improvement | [Feature request](https://github.com/thekrishnalabs/fakturapilot-community/issues/new?template=feature_request.yml) |
-| Ask a general product question | [Discussions](https://github.com/thekrishnalabs/fakturapilot-community/discussions) |
-| Resolve an account or billing issue | [Private contact](https://fakturapilot.de/kontakt) |
+| Ask a general product question | [GitHub Discussions](https://github.com/thekrishnalabs/fakturapilot-community/discussions) |
+| Improve public documentation | [Pull request](https://github.com/thekrishnalabs/fakturapilot-community/compare) |
+| Resolve an account or billing issue | [Private support](https://fakturapilot.de/kontakt) |
 | Report a security vulnerability | [Security policy](../SECURITY.md) |
 
-Use fictional data and redact all screenshots. Do not attach actual customer documents. For technical guidance on invoice formats and common errors, visit the [product reference](https://fakturapilot.de/docs).
+## What makes a useful report?
+
+Include:
+
+- the affected product area;
+- what you expected;
+- what actually happened;
+- a minimal synthetic or fully redacted example;
+- relevant format details, such as XRechnung or Factur-X;
+- browser or environment details when relevant.
+
+## Public-data rule
+
+Never post:
+
+- real invoices;
+- customer names or contact data;
+- tax IDs or bank details;
+- passwords, API keys, access tokens or session data;
+- unredacted screenshots;
+- private infrastructure details.
+
+For technical guidance on invoice formats and common errors, visit the [product documentation](https://fakturapilot.de/docs).
+
+## Scope
+
+This repository does not contain the private application source. Public pull requests should focus on documentation and community materials unless maintainers explicitly request another contribution.
