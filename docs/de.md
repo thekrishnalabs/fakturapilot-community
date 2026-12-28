@@ -1,17 +1,32 @@
-# FakturaPilot Community
+# FakturaPilot — Produkt- und Entwicklerübersicht
 
-[English](../README.md) · **Deutsch**
+## Was ist FakturaPilot?
 
-FakturaPilot ist eine webbasierte Lösung für elektronische Rechnungen für Selbstständige und kleine Unternehmen in Deutschland. Der Schwerpunkt liegt auf der Erstellung und Prüfung strukturierter Rechnungen sowie der Verwaltung von Rechnungsdokumenten.
+FakturaPilot ist ein fokussierter SaaS-Arbeitsbereich für elektronische Rechnungen. Die Lösung richtet sich an Selbstständige und kleine Unternehmen in Deutschland, die strukturierte Rechnungen erstellen, prüfen und verwalten möchten.
 
-## Wichtige Links
+## Warum wurde es entwickelt?
 
-- [Produktwebsite](https://fakturapilot.de/)
-- [Technische Dokumentation](https://fakturapilot.de/docs)
-- [E-Rechnung prüfen](https://fakturapilot.de/e-rechnung-pruefen)
-- [Community-Diskussionen](https://github.com/thekrishnalabs/fakturapilot-community/discussions)
-- [Kontakt und Support](https://fakturapilot.de/kontakt)
+Viele kleine Unternehmen nutzen entweder reine PDF-Werkzeuge ohne strukturierte E-Rechnung oder sehr umfangreiche Systeme, die für ihren Bedarf zu komplex sind. FakturaPilot konzentriert sich auf einen verständlichen E-Rechnungs-Workflow zwischen diesen beiden Extremen.
 
-Bitte veröffentlichen Sie keine echten Rechnungen, personenbezogenen Daten, Steuer- oder Bankdaten in öffentlichen Beiträgen. Sicherheitsprobleme bitte vertraulich gemäß unserer [Sicherheitsrichtlinie](../SECURITY.md) melden.
+## Wichtige Bereiche
 
-Dieses Repository dient dem öffentlichen Austausch und enthält nicht den Quellcode der Anwendung. Funktionsumfang und Verfügbarkeit entnehmen Sie bitte der Produktwebsite. Die Informationen stellen keine Rechts- oder Steuerberatung dar.
+- XRechnung;
+- ZUGFeRD / Factur-X;
+- Prüfung unterstützter XML- und hybrider PDF-Dateien;
+- verständlichere Hinweise zu Validierungsproblemen;
+- Archivierung und unterstützte Exporte;
+- Workflows für Selbstständige und kleine Unternehmen.
+
+Der aktuelle Funktionsumfang kann sich je nach Produktversion und Tarif unterscheiden. Maßgeblich ist die [offizielle Website](https://fakturapilot.de/).
+
+## Für Entwickler
+
+Dieses öffentliche Repository enthält Produktkontext, Dokumentation, Community-Richtlinien und eine konzeptionelle Architektur. Es enthält weder privaten Anwendungscode noch Produktionsgeheimnisse oder eine Self-Hosting-Distribution.
+
+- [Produktübersicht](project-overview.md)
+- [Entwicklerleitfaden](developer-guide.md)
+- [Community-Leitfaden](community.md)
+- [Beiträge leisten](../CONTRIBUTING.md)
+- [Sicherheitsrichtlinie](../SECURITY.md)
+
+Bitte veröffentlichen Sie keine echten Rechnungen, personenbezogenen Daten, Steuerdaten, Bankdaten oder Zugangsdaten in öffentlichen Beiträgen.
